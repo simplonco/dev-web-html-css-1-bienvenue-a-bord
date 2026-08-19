@@ -74,7 +74,7 @@ Voici quelques étapes basiques pour t'organiser.
 
 
 Voici une première ressource à suivre si tu n'as jamais utilisé d'éditeur de code (IDE).
-[Installer et utiliser Visual Studio Code](https://github.com/simplonco/dev-web-installer-et-utiliser-visual-studio-code)
+- [Installer et utiliser Visual Studio Code](https://github.com/simplonco/dev-web-installer-et-utiliser-visual-studio-code)
 
 ### Les bases pour démarrer
 
@@ -147,24 +147,8 @@ Pour finir, voici quelques ressources supplémentaires qui complèteront toutes 
 La ressource traitant des variables CSS te permettra très certainement de remplir une autre demande du client : « *pouvoir changer facilement la couleur principale pour l'adapter à sa charte graphique* ».
 
 
-## Challenge
 
-Publie ta solution sur [https://codesandbox.io](https://codesandbox.io/) dans un sandbox "simple", et partage le lien en guise de solution au challenge.
-![Create a Sandbox](images/codesandbox.png)
-
-<div class="alert-info" markdown="1">
-
-### Les outils du développeur : conseils et tutoriels
-
-Des ressources pour découvrir comment fonctionne la plateforme [Codesandbox.io](https://codesandbox.io/).
-- Créer un Sandbox
-- Faire un **Fork**
-- Publier et partager un Sandbox
-
-</div>
-
-
-### Critères de validation
+## Critères de validation
 
 - [ ] La mise en page est conforme à la maquette et au brief donné.
 - [ ] Un point de rupture permet de distinguer la version mobile de la version ordinateur.

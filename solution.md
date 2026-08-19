@@ -7,11 +7,12 @@ show_toc: true
 
 ## Une solution possible
 
-Regarde les onglets `index.html` et `style.css` ci-dessous pour lire la solution qui t'est proposée.
-Tu peux aussi ouvrir le code sur Codesanbox pour plus de lisibilité.
+Regarde les sections HTML et CSS ci-dessous pour lire la solution qui t'est proposée.
+
 Pour des raisons techniques, les images ont été remplacées par des png générés dynamiquement. À toi d'adapter avec les vrais fichiers.
 
-{% capture html %}
+### HTML
+```html
 <!DOCTYPE html>
 <html lang="en">
 
@@ -89,9 +90,11 @@ Pour des raisons techniques, les images ont été remplacées par des png géné
 </body>
 
 </html>
-{% endcapture %}
+```
 
-{% capture css %}
+### CSS
+
+```css
 :root {
     --primary-color: #A306B6;
     --primary-color-inverse: #fff;
@@ -277,10 +280,4 @@ footer {
 footer p {
     margin: 0;
 }
-{% endcapture %}
-
-{% include playground.html
-    id="solution"
-    initial_html=html 
-    initial_css=css 
-%}
+```
