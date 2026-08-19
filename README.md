@@ -79,19 +79,19 @@ Voici une première ressource à suivre si tu n'as jamais utilisé d'éditeur de
 ### Les bases pour démarrer
 
 Pour t'assurer d'avoir les bonnes bases, tu peux te pencher sur les ressources traitant du HTML et notamment celle présentant comment structurer correctement une page grâce aux balises sémantiques.
-[HTML - Chapitre 1 | Introduction au HTML](https://github.com/simplonco/dev-web-html-chapitre-1-introduction-au-html)
-[HTML - Chapitre 2 | What's in your `<head>` ?](https://github.com/simplonco/dev-web-html-chapitre-2-whats-in-your-head)
-[HTML - Chapitre 3 | L'écrit sous toutes ses formes](https://github.com/simplonco/dev-web-html-chapitre-3-lecrit-sous-toutes-ses-formes)
-[HTML - Chapitre 4 | Les liens hypertexte](https://github.com/simplonco/dev-web-html-chapitre-4-les-liens-hypertexte)
-[HTML - Chapitre 5 | Structure et sémantique](https://github.com/simplonco/dev-web-html-chapitre-5-structure-et-semantique)
+- [HTML - Chapitre 1 \| Introduction au HTML](https://github.com/simplonco/dev-web-html-chapitre-1-introduction-au-html)
+- [HTML - Chapitre 2 \| What's in your `<head>` ?](https://github.com/simplonco/dev-web-html-chapitre-2-whats-in-your-head)
+- [HTML - Chapitre 3 \| L'écrit sous toutes ses formes](https://github.com/simplonco/dev-web-html-chapitre-3-lecrit-sous-toutes-ses-formes)
+- [HTML - Chapitre 4 \| Les liens hypertexte](https://github.com/simplonco/dev-web-html-chapitre-4-les-liens-hypertexte)
+- [HTML - Chapitre 5 \| Structure et sémantique](https://github.com/simplonco/dev-web-html-chapitre-5-structure-et-semantique)
 
 Tu peux ensuite faire de même en découvrant les fondamentaux du CSS grâce à la ressource suivante.
 
-[CSS 1 : Introduction](https://github.com/simplonco/dev-web-css-1-introduction)
+- [CSS 1 : Introduction](https://github.com/simplonco/dev-web-css-1-introduction)
 
 Enfin, après ton **IDE**, le deuxième outil indispensable pour intégrer correctement et confortablement une page web est logé dans ton navigateur. C'est l'inspecteur.
 
-[CSS 2 : Inspecteur](https://github.com/simplonco/dev-web-css-2-inspecteur)
+- [CSS 2 : Inspecteur](https://github.com/simplonco/dev-web-css-2-inspecteur)
 
 
 
@@ -113,13 +113,13 @@ Tu te rendras vite compte qu'il existe souvent plusieurs réponses à ces questi
 Réalise d'abord la section « **About** » : c'est la plus "simple". 
 Tu peux apprendre dans la ressource suivante, entre autres, les rôles des propriétés CSS _**margin**_, _**padding**_ et les rudiments des affichages _**bloc**_ et _**inline**_. Cela t'aidera à réaliser cette partie.
 
-[CSS 3 : Box model](https://github.com/simplonco/dev-web-css-3-box-model)
+- [CSS 3 : Box model](https://github.com/simplonco/dev-web-css-3-box-model)
 
 #### Header et barre de navigation
 
 Poursuis tes lectures en découvrant l'affichage _**flex**_ grâce à la ressource du même nom qui t'aidera de monter la partie _**header**_.
 
-[CSS 4 : Flexbox](https://github.com/simplonco/dev-web-css-4-flexbox)
+- [CSS 4 : Flexbox](https://github.com/simplonco/dev-web-css-4-flexbox)
 
 #### Les articles
 
@@ -127,22 +127,22 @@ Passons à la section des articles.
 C'est l'occasion d'apprendre un type affichage un peu plus compliqué mais très puissant : le _**display grid**_.
 
 
-[CSS 5 : Grid](https://github.com/simplonco/dev-web-css-5-grid)
+- [CSS 5 : Grid](https://github.com/simplonco/dev-web-css-5-grid)
 
 #### Le responsive
 
 Tu te souviens du brief. Le client souhaite que son site s'affiche correctement sur mobile et sur ordinateur. Pour gérer cette contrainte devenue obligatoire pour tous les sites modernes, tu peux t'appuyer sur la ressource traitant du _**Responsive design**_ et découvrir les _**media queries**_.
 
-[CSS 6 : Responsive Design & Media queries](https://github.com/simplonco/dev-web-css-6-responsive-design-media-queries)
+- [CSS 6 : Responsive Design & Media queries](https://github.com/simplonco/dev-web-css-6-responsive-design-media-queries)
 
 #### Lectures complémentaires
 
 Pour finir, voici quelques ressources supplémentaires qui complèteront toutes ces premières notions. 
 
 
-[CSS 7 : Les variables](https://github.com/simplonco/dev-web-css-7-les-variables)
-[CSS 8 : Animations](https://github.com/simplonco/dev-web-css-8-animations)
-[CSS 5 : Grid](https://github.com/simplonco/dev-web-css-5-grid)
+- [CSS 7 : Les variables](https://github.com/simplonco/dev-web-css-7-les-variables)
+- [CSS 8 : Animations](https://github.com/simplonco/dev-web-css-8-animations)
+- [CSS 5 : Grid](https://github.com/simplonco/dev-web-css-5-grid)
 
 La ressource traitant des variables CSS te permettra très certainement de remplir une autre demande du client : « *pouvoir changer facilement la couleur principale pour l'adapter à sa charte graphique* ».
 
@@ -169,4 +169,6 @@ Des ressources pour découvrir comment fonctionne la plateforme [Codesandbox.io]
 - [ ] La mise en page est conforme à la maquette et au brief donné.
 - [ ] Un point de rupture permet de distinguer la version mobile de la version ordinateur.
 
-[Voir la solution](solution)
+---
+
+[Voir la solution](solution){:.alert-info}

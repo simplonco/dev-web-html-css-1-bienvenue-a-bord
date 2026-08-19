@@ -49,17 +49,17 @@ Pour des raisons techniques, les images ont été remplacées par des png géné
             <h2>Recent articles</h2>
             <div class="articles">
                 <article>
-                    <img src="https://fakeimg.pl/800x533/?text=responsive.png" alt="Responsive">
+                    <img src="https://fakeimg.pl/800x533/?text=responsive.png" alt="">
                     <h3>Responsive</h3>
                     <a href="#">Read</a>
                 </article>
                 <article>
-                    <img src="https://fakeimg.pl/800x800/?text=scalable.png" alt="Scalable">
+                    <img src="https://fakeimg.pl/800x800/?text=scalable.png" alt="">
                     <h3>Scalable</h3>
                     <a href="#">Read</a>
                 </article>
                 <article>
-                    <img src="https://fakeimg.pl/800x590/?text=inclusive.png" alt="Inclusive">
+                    <img src="https://fakeimg.pl/800x590/?text=inclusive.png" alt="">
                     <h3>Inclusive</h3>
                     <a href="#">Read</a>
                 </article>
@@ -279,4 +279,8 @@ footer p {
 }
 {% endcapture %}
 
-{% include playground.html html=html css=css %}
+{% include playground.html
+    id="solution"
+    initial_html=html 
+    initial_css=css 
+%}
